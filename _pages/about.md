@@ -22,7 +22,11 @@ I warmly welcome **research collaborations** in related areas. I am also happy t
 
 ## Publications
 
+- *(**ICLR 2027, Accepted**)* **Shaoqing Lin**, Jinhao Duan, Xiang Zheng, Gang Liu, Xiangyu Zhao, Ren Wang, Feng Liu, Kaidi Xu<sup>†</sup>. **"UniTrust: Unifying Risk Detection and Intervention with Minimal Task Supervision."**
+
 - *(**EMNLP 2025, Outstanding Paper Award, Oral Presentation**)* **Shaoqing Lin**, Chong Teng<sup>†</sup>, Fei Li, Donghong Ji, Lizhen Qu, Zhuang Li. **"DiscoSG: Towards Discourse-Level Text Scene Graph Parsing through Iterative Graph Refinement."** Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, November 2025. [**[Code]**](https://github.com/ShaoqLin/DiscoSG) [**[Paper]**](https://arxiv.org/abs/2506.15583)
+
+- *(**arXiv incoming**)* **Shaoqing Lin** et al. **"GradProp: Uncertainty Quantification for Long-Horizon LLM Agents via Gradient-Based Propagation."**
 
 - *(**Under Review**)* Yongqi Tong, Ruirui Wang, Kewei Fu, **Shaoqing Lin**, Sijie Dong, Zhenyu Zhang, Jiang-Ming Yang, Xin Zhang, Jianshe Li. **"MOSAIC: Scaling Multi-Objective Alignment via Stability-Gated Reverse Curriculum and Adaptive Goal Expansion."**
 {: .publication-list}
